@@ -1,0 +1,24 @@
+# 只跟踪项目代码、文档和清单。安装介质和本机状态均不进 Git。
+/netfx3/
+/ps2dlc/
+/redist/
+/SP3/
+/SQL2014VSTAFix/vsta/
+/VS2010Fix/vspatches/
+*.iso
+*.zip
+*.7z
+*.reg
+*.log
+*.exe
+*.dll
+*.mui
+*.msi
+*.msp
+*.cab
+logs/
+backups/
+部署结果.txt
+部署状态.json
+Thumbs.db
+desktop.ini
